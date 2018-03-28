@@ -1,0 +1,1 @@
+Page for explaining the abilities and chars of P1
