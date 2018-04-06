@@ -1,7 +1,6 @@
-**Microworld**, a new game by Armor Games. 
+**Microworld**
 
-Trello: [https://trello.com/b/E06kaPjh/microworld](https://trello.com/b/E06kaPjh/microworld)
-
+Project page: [https://github.com/KucherenkoSerhiy/Microworld/projects](https://github.com/KucherenkoSerhiy/Microworld/projects)
 Slack: legsandgun.
 
 Version control: Github, some of us working through [https://tortoisegit.org](https://tortoisegit.org).
