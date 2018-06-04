@@ -2,8 +2,8 @@
 
 Project page: [https://github.com/KucherenkoSerhiy/Microworld/projects](https://github.com/KucherenkoSerhiy/Microworld/projects)
 
-Slack: legsandgun.
+Slack: https://legsandgun.slack.com/
 
-Version control: Github, some of us working through [https://tortoisegit.org](https://tortoisegit.org).
+Version control: Github, for now (Microsoft with private repositories? Let's hope for it).
 
 Bring it on! 💯 
