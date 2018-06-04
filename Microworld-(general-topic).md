@@ -1,8 +1,7 @@
 ## Idea general del joc
 
-En un món en el que es busca explorar cap a exterior, l'espai, el més enllà, un grup de científics van apuntar insistentment cap a l'altra banda. Es van adonar que hi ha un món molt més interessant e inacabable aqui mateix, pero a una escala
-molt més petita. Aconseguint crear una primera versió de un robot que es capaç d'observar a la microescala, moure's i enmagatzemar coses, es van fer 
-fucking-millionare. Van tornar-se capitalistes fastigosos, van muntar una empresa enorme, i ara tenen una mena de agencia que paga millions a la gent per aconseguir 
+En un món en el que es busca explorar cap a exterior, l'espai, el més enllà, un grup de científics van apuntar insistentment cap a l'altra banda. Es van adonar que hi ha un món molt més interessant e inacabable aqui mateix, empetitint la búsqueda a la escala microscòpica. Aconseguint crear una primera versió de un robot que es capaç d'observar a la microescala, moure's i enmagatzemar coses, es van fer 
+fucking-millionare. Van tornar-se capitalistes fastigosos, van muntar una empresa enorme, i ara tenen una mena de agència que paga millions a la gent per aconseguir 
 que explorin el microworld amb multiples missions i funcions. 
 
 La societat molt rapidament es va acostumar a aixo, i hi ha gent que s'hi dedica professionalment amb una ilusio molt gran. Una ilusio molt gran, s'enten, de fer
