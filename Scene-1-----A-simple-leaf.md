@@ -41,9 +41,11 @@ Type of level:
 
 ## Locations
 
-Look at this how awesome: [](http://cache.boston.com/universal/site_graphics/blogs/bigpicture/micro_11_14/m04_walnut_leaf.jpg)
+Look at this how awesome: 
 
-The part on the top does the photosynteshis, in the middle bottom there is the interchange of gases: [](https://images.fineartamerica.com/images-medium-large/birch-leaf-sem-peter-bond-em-centre-university-of-plymouth.jpg).
+![fdas](http://cache.boston.com/universal/site_graphics/blogs/bigpicture/micro_11_14/m04_walnut_leaf.jpg)
+
+The part on the top does the photosynteshis, in the middle bottom there is the interchange of gases: ![](https://images.fineartamerica.com/images-medium-large/birch-leaf-sem-peter-bond-em-centre-university-of-plymouth.jpg).
 
 The space should be slightly like a maze. You are at first on the top, and you can go down. There should be more than one entry for getting inside the leaf, and only one 
 ending position (with a final boss). For getting there, you can get lost easily, with lore positions and similar. 
