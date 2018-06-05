@@ -4,8 +4,12 @@ The player starts in the surface of the earth, an iluminated place without much 
 the various pilis covering the surface. At some places we find water droplets, and we observe various life forms trying to compete for 
 getting the resources. 
 
-Think on a leaf with this strcture in mind:
+Think on a leaf with this structure in mind:
 ![](https://fthmb.tqn.com/VlzDnHHkTVsbuFQ7hkK2EfI2aCY=/768x0/filters:no_upscale():max_bytes(150000):strip_icc()/Leaf_Tissue_Structure-56e6d04c5f9b5854a9f9494e.jpg)
+
+A cleaner one: 
+![](https://lh4.googleusercontent.com/upnojJynHN-27k4UzTXrc3fUKLXUHhVccgGUGB2zv18G82MfhvoVL6T93N8Iwzj_a9ozSMaF9x_YkKagR811j4UJNM-p7nNdASbhypoNg8x-EwLnowlSxMFVlHa6rne12qVDHonsOOI)
+
 
 Some parts of the leaf are yellowish and sick. Yes, we start to get a hint that we will have to kill something big. 
 
