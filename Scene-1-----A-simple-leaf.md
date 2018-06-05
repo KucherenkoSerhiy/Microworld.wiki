@@ -1,6 +1,6 @@
 # Main idea
 
-The player starts in the surface of the earth, an iluminated place without much life (exogenous to the leaf itself). Everything is green, and our sight can only see 
+The player starts in the surface of the leaf, an iluminated place without much life (exogenous to the leaf itself). Everything is green, and our sight can only see 
 the various pilis covering the surface. At some places we find water droplets, and we observe various life forms trying to compete for 
 getting the resources. 
 
