@@ -54,5 +54,8 @@ The part on the top does the photosynteshis, in the middle bottom there is the i
 The space should be slightly like a maze. You are at first on the top, and you can go down. There should be more than one entry for getting inside the leaf, and only one 
 ending position (with a final boss). For getting there, you can get lost easily, with lore positions and similar. 
 
+This is a preview, with a possible distribution: 
 
+Enjoy brotherss! 
+![](https://github.com/KucherenkoSerhiy/Microworld/blob/scene2/Assets/sprites/tilesets/schemes/scena2_theleave.png)
 
